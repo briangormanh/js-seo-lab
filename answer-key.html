@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answer Key — Northline Specimen — SCM Training</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#060a14; --panel:#0a1020; --panel2:#0c1222;
+    --line:#1a2238; --line2:#141c2e;
+    --mint:#00e5a0; --coral:#ff6b57; --amber:#f5a623;
+    --text:#dce0ea; --dim:#8892a4; --dimmer:#4d5670;
+    --code:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);
+       line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Syne',sans-serif;color:#f0f2f7}
+  h1{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.14}
+  h2{font-size:1.35rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.4rem}
+  p{max-width:70ch}
+  a{color:var(--mint)}
+  code{font-family:var(--code);font-size:.86em;background:#0e1526;border:1px solid var(--line);
+       border-radius:4px;padding:.1em .38em;color:#b8c2d6;white-space:nowrap}
+  .wrap{max-width:940px;margin:0 auto;padding:0 2rem}
+  section{padding:3.2rem 0}
+  section+section{border-top:1px solid var(--line2)}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;text-transform:uppercase;
+           letter-spacing:.16em;color:var(--coral);display:block;margin-bottom:1rem}
+  .section-label{font-family:'Space Mono',monospace;font-size:.7rem;text-transform:uppercase;
+                 letter-spacing:.18em;color:var(--mint);margin-bottom:.5rem;display:block}
+  .section-desc{color:var(--dim);max-width:66ch;margin-bottom:2rem}
+  :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:3px}
+
+  .hero{padding:3.6rem 0 2.6rem;position:relative}
+  .hero::before{content:'';position:absolute;top:-140px;left:50%;transform:translateX(-50%);
+                width:700px;height:460px;pointer-events:none;
+                background:radial-gradient(ellipse,rgba(255,107,87,.06) 0%,transparent 68%)}
+  .hero h1{margin-bottom:1rem;max-width:20ch}
+  .hero p{color:var(--dim);font-size:1.03rem}
+  .warn{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.5rem;
+        background:rgba(255,107,87,.07);border:1px solid rgba(255,107,87,.28);
+        border-radius:8px;padding:.7rem 1.1rem;font-size:.86rem;color:#ffb3a6}
+  .warn b{color:var(--coral);font-family:'Space Mono',monospace;font-size:.7rem;
+          text-transform:uppercase;letter-spacing:.1em}
+
+  /* findings */
+  .find{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+        padding:1.6rem 1.7rem;position:relative;overflow:hidden}
+  .find+.find{margin-top:.7rem}
+  .find::before{content:'';position:absolute;top:0;left:0;bottom:0;width:2px;background:var(--coral)}
+  .find-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.9rem;flex-wrap:wrap}
+  .num{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--dimmer)}
+  .find h2{margin-bottom:0;font-size:1.15rem}
+  .sev{font-family:'Space Mono',monospace;font-size:.6rem;text-transform:uppercase;
+       letter-spacing:.1em;padding:.24rem .5rem;border-radius:4px;flex:none;
+       background:rgba(255,107,87,.13);color:var(--coral);border:1px solid rgba(255,107,87,.3)}
+  .find p{font-size:.92rem;color:var(--dim)}
+  .find p+p{margin-top:.6rem}
+  pre{background:#080d1a;border:1px solid var(--line);border-radius:6px;padding:.85rem 1rem;
+      overflow-x:auto;font-family:var(--code);font-size:.76rem;line-height:1.85;
+      color:#7a86a0;margin:.9rem 0}
+  pre b{color:var(--mint);font-weight:400}
+  pre i{color:#ffd9d2;font-style:normal}
+  pre .lbl{color:#39435e}
+  .listen{margin-top:1rem;padding:.8rem 1rem;background:rgba(0,229,160,.05);
+          border-left:2px solid var(--mint);border-radius:0 6px 6px 0;font-size:.87rem;color:#b6c4d4}
+  .listen b{color:var(--mint);font-family:'Space Mono',monospace;font-size:.66rem;
+            text-transform:uppercase;letter-spacing:.1em;display:block;margin-bottom:.25rem}
+
+  /* clean list */
+  .clean{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+  @media(max-width:760px){.clean{grid-template-columns:1fr}}
+  .cl{display:flex;gap:.7rem;align-items:flex-start;background:var(--panel2);
+      border:1px solid var(--line);border-radius:8px;padding:.75rem .95rem;font-size:.87rem}
+  .cl .tick{color:var(--mint);flex:none;font-size:.8rem;padding-top:.15rem}
+  .cl span b{display:block;color:#e6eaf2;font-weight:600}
+  .cl span i{font-style:normal;color:var(--dimmer);font-size:.8rem}
+
+  /* debrief */
+  .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:1.6rem}
+  @media(max-width:760px){.grade{grid-template-columns:1fr}}
+  .g{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.3rem}
+  .g::before{content:'';display:block;width:26px;height:2px;margin-bottom:.9rem}
+  .g1::before{background:var(--coral)}.g2::before{background:var(--amber)}.g3::before{background:var(--mint)}
+  .g b{display:block;font-family:'Space Mono',monospace;font-size:.66rem;text-transform:uppercase;
+       letter-spacing:.12em;color:var(--dimmer);margin-bottom:.5rem}
+  .g p{font-size:.87rem;color:var(--dim);max-width:none}
+  .g p strong{color:#e6eaf2;font-weight:600}
+
+  .qs{display:grid;gap:.45rem}
+  .q{background:var(--panel2);border:1px solid var(--line);border-radius:8px;
+     padding:.85rem 1.1rem;font-size:.9rem;color:#c6d0e0}
+  .q em{font-style:normal;color:var(--dimmer);font-size:.83rem;display:block;margin-top:.2rem}
+
+  .go{display:inline-flex;align-items:center;gap:.6rem;margin-top:.4rem;
+      background:rgba(0,229,160,.07);border:1px solid rgba(0,229,160,.3);color:var(--mint);
+      text-decoration:none;padding:.75rem 1.3rem;border-radius:8px;font-weight:600;
+      font-size:.92rem;transition:.25s}
+  .go:hover{background:rgba(0,229,160,.13);border-color:var(--mint);
+            box-shadow:0 0 26px rgba(0,229,160,.16)}
+  .go.alt{background:transparent;border-color:var(--line);color:var(--dim);margin-left:.5rem}
+  .go.alt:hover{border-color:#253050;color:var(--text);box-shadow:none;background:#0c1222}
+
+  .rule{background:linear-gradient(135deg,rgba(0,229,160,.06),transparent 60%);
+        border:1px solid rgba(0,229,160,.22);border-radius:12px;padding:2.2rem}
+  .rule blockquote{font-family:'Syne',sans-serif;font-size:clamp(1.15rem,2.3vw,1.5rem);
+                   font-weight:700;color:#f0f2f7;letter-spacing:-.02em;line-height:1.35;
+                   max-width:46ch;margin-bottom:1rem}
+  .rule p{color:var(--dim);font-size:.92rem}
+
+  footer{border-top:1px solid var(--line2);padding:2.2rem 0;color:var(--dimmer);font-size:.82rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .mono{font-family:'Space Mono',monospace}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow">SCM Training · Instructor Copy</span>
+  <h1>Answer key: the Northline specimen</h1>
+  <p>Four things on that page exist only in JavaScript. Everything else is clean, so anything she flags beyond these four is either a false positive worth discussing or a sharper eye than the exercise expected.</p>
+  <div class="warn"><b>Do not send</b> Nothing links to this page, but the URL is guessable. Send her the root URL only.</div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="section-label">The four findings</span>
+  <h2 style="font-size:1.6rem;margin-bottom:.4rem">What she should come back with</h2>
+  <p class="section-desc">Ordered by how much they cost. The reasoning matters more than the spot: a good answer names the element, and says who loses because of it.</p>
+
+  <div class="find">
+    <div class="find-top">
+      <span class="num">01</span><span class="sev">Critical</span>
+      <h2>The title tag says "Northline"</h2>
+    </div>
+    <p>The HTML ships a one-word title. JavaScript replaces it after load with the real, keyword-targeted version. Anything that does not run scripts sees a title with no service and no city in it.</p>
+<pre><span class="lbl">raw HTML</span>
+&lt;title&gt;Northline&lt;/title&gt;
+
+<span class="lbl">rendered</span>
+&lt;title&gt;<i>Centerless Grinding Services in Cleveland, OH | Northline Precision</i>&lt;/title&gt;</pre>
+    <p>The meta description is part of the same finding. It does not exist in the raw HTML at all, and gets built with <code>document.createElement</code> in the same script.</p>
+    <div class="listen"><b>Listen for</b>Whether she connects it to the search result itself. The title is the clickable line in Google. Here it is being handed over as a single word.</div>
+  </div>
+
+  <div class="find">
+    <div class="find-top">
+      <span class="num">02</span><span class="sev">Critical</span>
+      <h2>The H1 is an empty tag</h2>
+    </div>
+    <p>The biggest text on the page is the biggest text on the page only after JavaScript runs. In the HTML it is an empty element with an ID on it.</p>
+<pre><span class="lbl">raw HTML</span>
+&lt;h1 id="heroTitle"&gt;&lt;/h1&gt;
+
+<span class="lbl">rendered</span>
+&lt;h1 id="heroTitle"&gt;<i>Centerless Grinding Services in Cleveland, Ohio</i>&lt;/h1&gt;</pre>
+    <div class="listen"><b>Best way to catch it</b>Search the raw HTML for "Centerless Grinding Services in Cleveland" and get zero hits. If she found it this way rather than by scrolling, that is the habit you want.</div>
+  </div>
+
+  <div class="find">
+    <div class="find-top">
+      <span class="num">03</span><span class="sev">Critical</span>
+      <h2>The opening paragraph is empty too</h2>
+    </div>
+    <p>Same pattern, one line down. The hero paragraph carries the location, the founding year, the materials, and the lead time. All of it is in a JavaScript object rather than the page.</p>
+<pre><span class="lbl">raw HTML</span>
+&lt;p id="heroIntro"&gt;&lt;/p&gt;</pre>
+    <div class="listen"><b>Worth raising</b>This paragraph is the page's answer to "what do you do and where." That is exactly the sentence an AI assistant would quote, and there is nothing there to quote.</div>
+  </div>
+
+  <div class="find">
+    <div class="find-top">
+      <span class="num">04</span><span class="sev">Critical</span>
+      <h2>A whole section of subheadings and copy</h2>
+    </div>
+    <p>"Why Shops Send Us Their Tightest Work" plus its three card subheadings and all their body copy are rendered from a JavaScript array into one empty div. In the raw HTML the entire section is a single line.</p>
+<pre><span class="lbl">raw HTML</span>
+&lt;div id="whyRoot"&gt;&lt;/div&gt;
+
+<span class="lbl">rendered</span>
+&lt;div id="whyRoot"&gt;
+  &lt;h2&gt;<i>Why Shops Send Us Their Tightest Work</i>&lt;/h2&gt;
+  &lt;h3&gt;<i>Tolerances Most Shops Quote Away</i>&lt;/h3&gt;
+  &lt;h3&gt;<i>Hard Materials Without a Surcharge</i>&lt;/h3&gt;
+  &lt;h3&gt;<i>One Building, Three Operations</i>&lt;/h3&gt;
+&lt;/div&gt;</pre>
+    <div class="listen"><b>The trick that finds it</b>Count the headings on screen, then count them in the raw HTML. Five H2s on screen, four in the source. Seven H3s on screen, four in the source. Those gaps are the tell, and counting is how you catch this on a real site.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="section-label">Deliberately clean</span>
+  <h2 style="font-size:1.6rem;margin-bottom:.4rem">Everything she should not flag</h2>
+  <p class="section-desc">All of this is correct in the raw HTML. If she flags one of these, she is reading the diff instead of thinking about it, which is a useful thing to catch now.</p>
+
+  <div class="clean">
+    <div class="cl"><span class="tick">✓</span><span><b>Canonical tag</b><i>in the head, hardcoded</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>Structured data</b><i>JSON-LD, hardcoded</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>Nav links</b><i>real &lt;a href&gt;, not spans</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>All three tab panels</b><i>in the HTML, JS only toggles them</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>FAQ questions and answers</b><i>native &lt;details&gt;</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>Industry links</b><i>real &lt;a href&gt; in the HTML</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>Capabilities H2 and its copy</b><i>hardcoded, on purpose</i></span></div>
+    <div class="cl"><span class="tick">✓</span><span><b>Cookie banner</b><i>built in JS, and that is fine</i></span></div>
+  </div>
+
+  <div class="listen" style="margin-top:1.4rem;max-width:70ch">
+    <b>The one judgment call</b>The cookie banner shows up in the diff as JavaScript adding content to the page, which looks exactly like findings 1 through 4 if you are only pattern-matching. It is the only thing on the page testing whether she can tell content from furniture. If she flags it, that is the conversation, not a mistake.
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="section-label">Debrief</span>
+  <h2 style="font-size:1.6rem;margin-bottom:.4rem">How to read her answer</h2>
+  <p class="section-desc">The tabs matter more than the count.</p>
+
+  <div class="grade">
+    <div class="g g1">
+      <b>Found 0 to 1</b>
+      <p>She is looking at the page, not the source. <strong>Have her search the raw HTML for the H1 text while you watch.</strong> The moment it returns nothing usually does the teaching by itself.</p>
+    </div>
+    <div class="g g2">
+      <b>Found 2 to 3</b>
+      <p>Expected, and fine. The section of subheadings is the one people miss, because an empty div does not look like anything. <strong>Teach the count-the-headings trick.</strong></p>
+    </div>
+    <div class="g g3">
+      <b>Found all 4</b>
+      <p>Push on why instead. <strong>Ask which of the four she would fix first, and what she would say to a developer who pushes back.</strong> That is the part the job actually needs.</p>
+    </div>
+  </div>
+
+  <div class="qs">
+    <div class="q">Which of these would you fix first, and why that one?
+      <em>Looking for the title tag, and a reason connected to search results rather than to a checklist.</em></div>
+    <div class="q">The page looks completely fine in the browser. So how bad is this really?
+      <em>Looking for her to separate the human from the crawler. Whether she raises AI crawlers unprompted is a bonus, not a requirement.</em></div>
+    <div class="q">The developer says Google runs JavaScript now, so this is a non-issue. What do you say?
+      <em>Looking for: Google does render, but on a delay it controls, and the crawlers behind AI assistants generally do not render at all.</em></div>
+    <div class="q">The client wants to keep the tabs and the FAQ interactive. Do they have to go?
+      <em>Looking for no. Ship the content in the HTML, let JavaScript toggle it. The fixed page is the proof.</em></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="section-label">For the debrief</span>
+  <h2 style="font-size:1.6rem;margin-bottom:.4rem">The same page, built correctly</h2>
+  <p class="section-desc">Identical design, identical copy, identical working tabs and FAQ. Every element ships in the HTML, so the diff comes back nearly empty. Show it after she has committed to her answer, not before.</p>
+  <a class="go" href="fixed/" target="_blank" rel="noopener">Open the fixed version →</a>
+  <a class="go alt" href="./" target="_blank" rel="noopener">Open the specimen →</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="rule">
+    <span class="section-label">The rule to land</span>
+    <blockquote>If it earns a ranking, it ships in the HTML. If it only helps a human, JavaScript is fine.</blockquote>
+    <p>Titles, meta descriptions, canonicals, headings, body copy, links, and structured data are the first group. Cookie banners, menus, filters, and animations are the second. When she is unsure, the test is whether she would want the text to show up in a search result.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Sixth City Marketing · Internal Training · Instructor copy</span>
+  <span class="mono">Northline Precision is fictional.</span>
+</div></footer>
+
+</body>
+</html>
